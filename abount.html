@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About - Muthu Pharmacy</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+
+        <div class="logo">
+            Muthu Pharmacy
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+
+                <li><a href="about.html">ABOUT</a></li>
+
+                <li><a href="#">DEPARTMENT</a></li>
+
+                <li><a href="#">DOCTORS</a></li>
+
+                <li><a href="service.html">CONTACT</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section">
+
+        <div class="about-content">
+
+            <h1>About Our Medical Store</h1>
+
+            <p>
+                Muthu Pharmacy Medical Store provides
+                quality medicines and healthcare products
+                with fast and safe service.
+            </p>
+
+            <p>
+                We are available 24/7 for emergency support
+                and online appointments.
+            </p>
+
+            <p>
+                Our expert pharmacists are always ready to
+                assist you with your healthcare needs.
+            </p>
+
+        </div>
+
+        <div class="about-image">
+
+            <img id="slideImage"
+             src="jo2.jpg"
+                 width="500"
+                   height="300"
+                 alt="Medical">
+
+        </div>
+          <script>
+
+        // IMAGE SLIDER
+        let images = ["jo2.jpg", "jo6.jpg"];
+
+        let index = 0;
+
+        function changeImage() {
+
+            index++;
+
+            if(index >= images.length) {
+                index = 0;
+            }
+
+            document.getElementById("slideImage").src = images[index];
+        }
+
+        // 5 sec ku image change
+        setInterval(changeImage, 5000);
+    </script>
+
+    </section>
+
+</body>
+
+</html>

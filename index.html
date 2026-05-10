@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medical Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">Muthu Pharmacy</div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="abount.html">ABOUT</a></li>
+                <li><a href="#">DEPARTMENT</a></li>
+                <li><a href="#">DOCTORS</a></li>
+                <li><a href="#">BLOG</a></li>
+                <li><a href="service.html">CONTACT</a></li>
+
+                <!-- LOGIN -->
+                <li><a href="#" onclick="openForm()">LOGIN</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="content">
+
+            <h2 class="top-text">
+                MUTHU PHARMACY MEDICAL STORE
+            </h2>
+
+            <!-- IMAGE SLIDER -->
+            <img id="slideImage"
+                 src="jo.jpg"
+                 width="500"
+                 height="300"
+                 alt="Medical Store">
+                 
+                 
+
+
+            <br><br>
+             
+           
+            <section class="cards-section">
+
+    <div class="card">
+        <h2>Primary Care</h2>
+
+        <p>
+            An so vulgar to on points wanted
+            rapture ous resolving continued household
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Emergency Cases</h2>
+
+        <p>
+            An so vulgar to on points wanted
+            rapture ous resolving continued household
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Online Appointment</h2>
+
+        <p>
+            An so vulgar to on points wanted
+            rapture ous resolving continued household
+        </p>
+    </div>
+
+</section>
+
+
+        </div>
+
+    </section>
+
+    <!-- LOGIN FORM -->
+    <div id="appointmentForm" class="form-popup">
+
+        <h2>Make Appointment</h2>
+
+        <input type="text" placeholder="Enter Name">
+
+        <input type="email" placeholder="Enter Email">
+
+        <textarea placeholder="Your Message"></textarea>
+
+        <button onclick="submitForm()">
+    Submit
+</button>
+
+        <button type="button" onclick="closeForm()">
+            Close
+        </button>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+
+        // IMAGE SLIDER
+        let images = ["jo.jpg", "jo3.jpg", "jo5.jpg"];
+
+        let index = 0;
+
+        function changeImage() {
+
+            index++;
+
+            if(index >= images.length) {
+                index = 0;
+            }
+
+            document.getElementById("slideImage").src = images[index];
+        }
+
+        // 5 sec ku image change
+        setInterval(changeImage, 5000);
+
+        // OPEN FORM
+        function openForm() {
+            document.getElementById("appointmentForm").style.display = "block";
+        }
+
+        // CLOSE FORM
+        function closeForm() {
+            document.getElementById("appointmentForm").style.display = "none";
+        }
+
+    </script>
+    <script>
+
+function submitForm() {
+
+    alert("Appointment Submitted Successfully!");
+
+}
+
+</script>
+
+</body>
+</html>
